@@ -1,0 +1,14 @@
+# Sanal ortam klasörleri
+.venv/
+venv/
+env/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Jupyter otomatik kayıt klasörü
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
