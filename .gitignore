@@ -16,3 +16,5 @@ __pycache__/
 # MLflow yerel çalışma dosyalari
 mlflow.db
 mlartifacts/
+
+yedek/
